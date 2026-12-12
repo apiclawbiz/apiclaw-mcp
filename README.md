@@ -1,13 +1,20 @@
 # APIClaw MCP Server
 
-Hosted MCP (Model Context Protocol) server for [APIClaw](https://apiclaw.biz), the flat-rate OpenAI-compatible AI API gateway: one key for Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM and 100+ models, priced by requests per day instead of per token. Plans $19–$129/month, 500–8,000 requests/day, free 50-request trial.
+Hosted MCP (Model Context Protocol) server for [APIClaw](https://apiclaw.biz), the flat-rate OpenAI-compatible AI API gateway: one key for Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM and 100+ models, priced by requests per day instead of per token. Plans $19–$129/month, 500–8,000 requests/day, free 50-request trial. A flat-rate alternative to per-token billing for Claude Code, Cursor, Codex and other coding agents.
 
 ## Endpoint
-
 - URL: `https://apiclaw.biz/mcp`
 - Transport: Streamable HTTP (hosted, remote — nothing to install)
-- Auth: APIClaw API key
+- Auth: Bearer API key header (your APIClaw API key)
+- Official MCP Registry: `io.github.apiclawbiz/apiclaw`
 
-Connect it from any MCP client that supports remote servers (Claude, Codex, Cursor and others) by adding the endpoint URL above with your APIClaw key. The server can list available models, check your request quota, and issue chat completions through the gateway.
+The server can list available models, check your request quota, and issue chat completions through the gateway.
 
-Also published on the Official MCP Registry as `io.github.apiclawbiz/apiclaw`.
+## Connect
+Claude Code: `claude mcp add --transport http apiclaw https://apiclaw.biz/mcp --header "Authorization: Bearer YOUR_APICLAW_API_KEY"`
+Cursor / Claude Desktop / VS Code: add an mcpServers entry named apiclaw with url https://apiclaw.biz/mcp and an Authorization Bearer header with your APIClaw API key.
+
+## Links
+- Website: https://apiclaw.biz
+- MCPHub: https://www.mcphub.app/registry/apiclawbiz/apiclaw-mcp
+- Sister product: [JenVid](https://jenvid.com) AI image/video studio, MCP at https://jenvid.com/mcp (docs: https://jenvid.com/docs/mcp)
