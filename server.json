@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apiclawbiz/apiclaw",
+  "title": "APIClaw",
+  "description": "Flat-rate AI API gateway: one key for Claude, GPT, Gemini and 100+ models, no per-token billing.",
+  "version": "1.0.1",
+  "websiteUrl": "https://apiclaw.biz",
+  "repository": {
+    "url": "https://github.com/apiclawbiz/apiclaw-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apiclaw.biz/mcp"
+    }
+  ]
+}
