@@ -1,5 +1,9 @@
 # APIClaw MCP Server
 
+[![APIClaw MCP connector](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw)
+
+Registries: [Official Registry `io.github.apiclawbiz/apiclaw`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.apiclawbiz%2Fapiclaw) · [MCPHub](https://www.mcphub.app/registry/apiclawbiz/apiclaw-mcp) · [Glama](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw)
+
 Hosted MCP (Model Context Protocol) server for [APIClaw](https://apiclaw.biz), the flat-rate OpenAI-compatible AI API gateway: one key for Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM and 100+ models, priced by requests per day instead of per token. Plans $19–$129/month, 500–8,000 requests/day, free 50-request trial. A flat-rate alternative to per-token billing for Claude Code, Cursor, Codex and other coding agents.
 
 ## Endpoint
@@ -17,4 +21,5 @@ Cursor / Claude Desktop / VS Code: add an mcpServers entry named apiclaw with ur
 ## Links
 - Website: https://apiclaw.biz
 - MCPHub: https://www.mcphub.app/registry/apiclawbiz/apiclaw-mcp
+- Glama: https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw
 - Sister product: [JenVid](https://jenvid.com) AI image/video studio, MCP at https://jenvid.com/mcp (docs: https://jenvid.com/docs/mcp)
