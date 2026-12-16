@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.apiclawbiz/apiclaw",
   "title": "APIClaw",
-  "description": "Flat-rate AI API gateway: one key for Claude, GPT, Gemini and 100+ models, no per-token billing.",
+  "description": "33 AI coding models on one key, flat-rate per request $19-$129/mo, free 50-request trial.",
   "version": "1.0.1",
   "websiteUrl": "https://apiclaw.biz",
   "repository": {
