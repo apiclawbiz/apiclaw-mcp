@@ -2,9 +2,9 @@
 
 [![APIClaw MCP connector](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw)
 
-Registries: [Official Registry `io.github.apiclawbiz/apiclaw`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.apiclawbiz%2Fapiclaw) · [MCPHub](https://www.mcphub.app/registry/apiclawbiz/apiclaw-mcp) · [Glama](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw)
+Registries: [Official Registry `io.github.apiclawbiz/apiclaw`](https://registry.modelcontextprotocol.io/v0/servers?search=apiclawbiz%2Fapiclaw) · [MCPHub](https://www.mcphub.app/registry/apiclawbiz/apiclaw-mcp) · [Glama](https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw)
 
-Hosted MCP (Model Context Protocol) server for [APIClaw](https://apiclaw.biz), the flat-rate OpenAI-compatible AI API gateway: one key for 33 AI coding models, priced per request (by requests per day) instead of per token. Plans $19-$129/month, 500-8,000 requests/day, free 50-request trial (no card). A flat-rate alternative to per-token billing for Claude Code, Cursor, Codex and other coding agents.
+Hosted MCP (Model Context Protocol) server for [APIClaw](https://apiclaw.biz), the flat-rate OpenAI-compatible AI API gateway: one key for 33 AI coding models (Claude Fable 5, Opus 5.5, Sonnet 5, GPT-6 Sol, GPT-6.2 Sol, GLM, Kimi, Qwen, DeepSeek, MiniMax), priced per request (by requests per day) instead of per token. Plans $19-$129/month, 500-8,000 requests/day, free 50-request trial (no card). A flat-rate alternative to per-token billing for Claude Code, Cursor, Codex and other coding agents.
 
 ## Endpoint
 - URL: `https://apiclaw.biz/mcp`
