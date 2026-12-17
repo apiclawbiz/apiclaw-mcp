@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "apiclaw",
+  "version": "1.0.0",
+  "description": "Flat-rate OpenAI-compatible gateway MCP. 33 AI coding models, per-request pricing, free 50-request trial.",
+  "homepage": "https://apiclaw.biz",
+  "repository": "https://github.com/apiclawbiz/apiclaw-mcp",
+  "license": "MIT",
+  "keywords": ["llm-gateway", "ai-api", "coding", "mcp"]
+}
