@@ -1,0 +1,21 @@
+{
+  "name": "apiclaw",
+  "version": "1.0.0",
+  "description": "Call 100+ AI models through one OpenAI-compatible gateway from Gemini CLI.",
+  "mcpServers": {
+    "apiclaw": {
+      "httpUrl": "https://apiclaw.biz/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APICLAW_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIClaw API Key",
+      "description": "Your APIClaw API key from apiclaw.biz",
+      "envVar": "APICLAW_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
