@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apiclaw": {
+      "serverUrl": "https://apiclaw.biz/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APICLAW_API_KEY"
+      }
+    }
+  }
+}
