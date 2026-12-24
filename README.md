@@ -23,3 +23,9 @@ Cursor / Claude Desktop / VS Code: add an mcpServers entry named apiclaw with ur
 - MCPHub: https://www.mcphub.app/registry/apiclawbiz/apiclaw-mcp
 - Glama: https://glama.ai/mcp/connectors/io.github.apiclawbiz/apiclaw
 - Sister product: [JenVid](https://jenvid.com) AI image/video studio, MCP at https://jenvid.com/mcp (docs: https://jenvid.com/docs/mcp)
+
+
+## Antigravity
+Install: `agy plugin install https://github.com/apiclawbiz/apiclaw-mcp`
+
+Then replace `YOUR_APICLAW_API_KEY` in `mcp_config.json` with your APIClaw API key.
