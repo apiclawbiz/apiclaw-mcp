@@ -1,0 +1,16 @@
+{
+  "name": "apiclaw",
+  "displayName": "APIClaw",
+  "description": "Call 100+ AI models through one OpenAI-compatible gateway. List models, check quota and status.",
+  "version": "1.0.0",
+  "logo": "logo.png",
+  "suggestedPrompts": [
+    "List available AI models",
+    "Check my request quota",
+    "Compare models for coding"
+  ],
+  "author": {
+    "name": "APIClaw",
+    "url": "https://apiclaw.biz"
+  }
+}
