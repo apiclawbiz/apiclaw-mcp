@@ -1,0 +1,8 @@
+{
+  "name": "apiclaw",
+  "description": "APIClaw MCP server: 100+ models behind one API key. Endpoint https://apiclaw.biz/mcp (Streamable HTTP, Bearer API key).",
+  "version": "1.0.0",
+  "author": {
+    "name": "APIClaw"
+  }
+}
